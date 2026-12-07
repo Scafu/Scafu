@@ -1,17 +1,23 @@
-<h1 align="center">Hi, I'm Alessandro aka Scafu</h1>
-<h3 align="center">💻 CS Graduate at University of Padua</h3>
+# Hi, I'm Alessandro
 
-About Me:
+**Junior Mobile Developer at @Wavelop**
 
-- I'm 22 years old.
-- I'm currently working at @Wavelop.
-- Learning <strong>Kotlin, Compose</strong> and refining my <strong>Flutter </strong>skills.
+I focus on mobile development, from how the operating system works to the user experience that makes an app better. I currently maintain multiple apps in collaboration with other teams.
 
----
+## Tech Stack
 
-### 🧰 Languages:
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=dart,flutter,kotlin,bash,git&theme=dark"width="40%" />
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,git,bash&theme=dark" height="40" alt="Flutter, Dart, Kotlin, Git, Bash" />
 </p>
 
+Currently learning Kotlin and Jetpack Compose.
+
+## Projects
+
+- **Podi**: a mobile app for pediatric osteopaths to manage young patients' data, developed with the team at @Wavelop
+- **[Trophies Tracker](https://github.com/Scafu/ThrophiesTracker)**: a Flutter app I developed to track trophies and achievements, using data from your Steam and PSN accounts
+
+## Education
+
+**BSc Computer Science**, University of Padua  
+Thesis: [Scafu/CS_thesis](https://github.com/Scafu/CS_thesis)
