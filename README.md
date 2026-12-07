@@ -15,7 +15,7 @@ Currently learning Kotlin and Jetpack Compose.
 ## Projects
 
 - **Podi**: a mobile app for pediatric osteopaths to manage young patients' data, developed with the team at @Wavelop
-- **[Trophies Tracker](https://github.com/Scafu/ThrophiesTracker)**: a Flutter app I developed to track trophies and achievements, using data from your Steam and PSN accounts
+- **[Trophies Tracker](https://github.com/Scafu/TrophiesTracker)**: a Flutter app I developed to track trophies and achievements, using data from your Steam and PSN accounts
 
 ## Education
 
